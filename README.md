@@ -22,3 +22,23 @@ Tüm bilgiler kamuya açık kaynaklardan derlenmiş tarihsel gerçeklere dayanı
 ## Amaç
 
 Bu proje, Linux’un nasıl başladığını, nasıl büyüdüğünü ve bugün neden bu kadar yaygın kullanıldığını anlamak isteyenler için hazırlanmıştır. Her dosya kendi içinde bağımsız bir anlatım sunar.
+
+
+---
+
+# Windows ve Linux Karşılaştırma Çalışması
+
+Bu bölüm, depodaki Linux tarihçesi ve temel kullanım konularını tamamlayacak şekilde Windows ile Linux'u masaüstü bilgisayarlar açısından karşılaştırır.
+
+## Karşılaştırma dosyaları
+
+- [Windows işletim sistemi](01-Windows/README.md)
+- [Linux işletim sistemi](02-Linux/README.md)
+- [Windows ve Linux karşılaştırması](03-Karsilastirma/README.md)
+- [Avantajlar ve dezavantajlar](04-Avantajlar-ve-Dezavantajlar/README.md)
+- [Güvenlik ve performans](05-Guvenlik-ve-Performans/README.md)
+- [Kullanım alanları ve seçim rehberi](06-Kullanim-Alanlari/README.md)
+- [Sonuç](07-Sonuc/README.md)
+- [Kaynakça](KAYNAKCA.md)
+
+> Not: Mevcut Linux tarihçesi dosyaları korunmuştur. Yeni karşılaştırma bölümü ayrı klasörlerde tutulur.
