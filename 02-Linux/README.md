@@ -2,7 +2,7 @@
 
 ## Linux nedir?
 
-**Linux**, 1991 yılında Linus Torvalds tarafından geliştirilmeye başlanan açık kaynaklı bir işletim sistemi çekirdeğidir. Günlük kullanımda “Linux” denildiğinde çoğunlukla Linux çekirdeğini, sistem araçlarını ve uygulamaları bir araya getiren **Linux dağıtımları** kastedilir.
+**Linux**, 1991 yılında Linus Torvalds tarafından geliştirilmeye başlanan açık kaynaklı bir işletim sistemi çekirdeğidir. Günlük kullanımda “Linux” denildiğinde çoğunlukla Linux çekirdeğini, sistem araçlarını, kütüphaneleri, servisleri ve uygulamaları bir araya getiren bir **dağıtım** kastedilir.
 
 Ubuntu, Fedora, Debian, Linux Mint ve openSUSE bu dağıtımlara örnektir. Dağıtımların masaüstü ortamları, paket yöneticileri, varsayılan yazılımları ve güncelleme politikaları farklı olabilir.
 
@@ -26,25 +26,47 @@ Ubuntu, Fedora, Debian, Linux Mint ve openSUSE bu dağıtımlara örnektir. Dağ
 
 Bu tanımlar genel eğilimleri anlatır; her dağıtım birden fazla amaçla kullanılabilir.
 
-## Avantajları
+## Linux sisteminin katmanları
 
-- Birçok dağıtım ücretsiz olarak indirilebilir ve kullanılabilir.
-- Açık kaynak yapısı şeffaflık ve topluluk katkısı sağlar.
-- Eski veya kaynakları sınırlı bilgisayarlar için hafif masaüstü seçenekleri bulunur.
-- Yazılım geliştirme, sunucu ve otomasyon işlerinde güçlü araçlar sunar.
-- Kullanıcı sistemini ihtiyacına göre ayrıntılı biçimde özelleştirebilir.
+1. **Donanım:** CPU, bellek, depolama, ağ ve çevre birimleri.
+2. **Çekirdek:** Süreç, bellek, sürücü, ağ ve dosya sistemi mekanizmaları.
+3. **Sistem kütüphaneleri:** Uygulamalar ile çekirdek arayüzleri arasında ortak işlevler.
+4. **Kullanıcı alanı araçları:** Kabuk, temel komutlar, servisler ve yönetim araçları.
+5. **Dağıtım katmanı:** Paket depoları, varsayılan yapılandırmalar ve destek politikası.
+6. **Uygulamalar ve masaüstü:** Kullanıcının doğrudan çalıştırdığı programlar.
 
-## Sınırlı yönleri
+Bu ayrım, bir sorun çıktığında hangi katmanın inceleneceğini belirlemeye yardım eder.
 
-- Bazı ticari uygulamalar Linux için hiç sunulmayabilir veya özellikleri farklı olabilir.
-- Bazı oyunlar ve özel donanımlar için uyumluluk sorunu yaşanabilir.
-- Dağıtımlar arasında kurulum ve yönetim yöntemleri değişebilir.
-- Sorun çözmek için terminal veya teknik dokümantasyon öğrenmek gerekebilir.
+## Dosya sistemi ve izin modeli
+
+Linux tek bir kök dizin ağacı (`/`) kullanır. `/etc` yapılandırma, `/home` kullanıcı dosyaları, `/var` değişken veri, `/usr` dağıtım yazılımları için yaygın konumlardır. Dosya erişimi kullanıcı, grup ve diğer kullanıcı izinleriyle kontrol edilir; ACL ve capabilities daha ayrıntılı mekanizmalar sağlar.
+
+## Süreç, servis ve paket yönetimi
+
+Bir program çalıştırıldığında süreç oluşur. Süreçler PID ve kullanıcı kimliğiyle izlenir. systemd kullanan dağıtımlarda servisler unit dosyalarıyla tanımlanır ve günlükler journal üzerinden incelenebilir. Paket yöneticisi yazılım kurulumunu, bağımlılıkları ve güncellemeleri yönetir.
 
 ## Güvenlik ve güncelleme
 
-Linux sistemlerinde kullanıcı izinleri, paket depoları ve güvenlik güncellemeleri önemli rol oynar. Güvenlik seviyesi yalnızca işletim sisteminin adına bağlı değildir; dağıtımın destek durumu, güncelleme alışkanlığı, kurulum kaynakları ve kullanıcı yapılandırması da belirleyicidir.
+Güvenlik yalnızca işletim sistemi adına bağlı değildir. Desteklenen sürüm kullanmak, resmî ve imzası doğrulanan paket kaynaklarını tercih etmek, en az ayrıcalıkla çalışmak, yedek almak ve geri yüklemeyi denemek gerekir.
+
+## Windows'tan Linux'a geçişte değerlendirme
+
+- Günlük kullandığın uygulamaların Linux sürümü veya uygun alternatifi var mı?
+- Donanımın (Wi-Fi, GPU, yazıcı, kamera, uyku/uyanma) destekleniyor mu?
+- Oyun, profesyonel tasarım ve özel çevre birimi gereksinimlerin neler?
+- Dosyaların yedeği ve geri dönüş planı hazır mı?
+- Önce canlı USB veya sanal makineyle uyumluluğu denedin mi?
+
+Linux'a geçiş, tüm Windows uygulamalarının bire bir çalışacağı anlamına gelmez. Uygulama uyumluluğunu iş akışına göre test et.
+
+## Bir sonraki adım: uygulamalı mühendislik
+
+Bu sayfa kavramsal giriş niteliğindedir. Terminalde kod yazmak ve sistem davranışını ileri düzeyde öğrenmek için şu özgün programı izle:
+
+**[Ergin Linux Lab — 14 modüllük eğitim ve laboratuvarlar](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
+
+Müfredat Bash, Python, C, süreçler, systemd, depolama, ağ, paket güveni, performans, namespaces/cgroups ve güvenli işletimi içerir.
 
 ## Özet
 
-Linux; açık kaynak, özelleştirme, yazılım geliştirme ve sistem yönetimi alanlarında esnek bir seçenektir. Ancak kullanılacak programların ve donanımın seçilen dağıtımla uyumlu olup olmadığı önceden kontrol edilmelidir.
+Linux; açık kaynak, özelleştirme, yazılım geliştirme ve sistem yönetimi alanlarında esnek bir seçenektir. İleri seviye kullanım için terminal, dosya sistemi, süreç, ağ ve güvenlik katmanlarını birlikte anlamak gerekir.
