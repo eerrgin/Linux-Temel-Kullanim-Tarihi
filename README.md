@@ -23,7 +23,7 @@ Bu depo Linux'un tarihini, çekirdek gelişimini, dağıtımlarını ve Windows 
 
 Daha ayrıntılı, örnek kodlu ve görev tabanlı eğitim:
 
-**[Ergin Linux Lab — 14 modüllük eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
+**[Ergin Linux Lab — 15 modüllük eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
 
 Program; terminal, Bash, dosya sistemi, izinler, süreçler, systemd, depolama, ağ, paket imzaları, Python, C, hata ayıklama, kernel kavramları, güvenlik ve bitirme projesini kapsar.
 
