@@ -4,6 +4,14 @@ Bu depo Linux'un tarihini ve temel işletim sistemi kavramlarını açıklar. Ko
 
 **[Ergin Linux Lab — 15 modüllük Türkçe eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
 
+## İlgili uzmanlık depoları
+
+- [Ergin Süreç Omurgası](https://github.com/eerrgin/ergin-surec-omurgasi): Linux `/proc` süreç ölçümleri.
+- [Ergin ELF Defteri](https://github.com/eerrgin/ergin-elf-defteri): ELF başlığını salt okunur inceleme.
+- [Ergin Bellek Alanı](https://github.com/eerrgin/ergin-bellek-alani): C arena allocator, hizalama ve bellek ömrü.
+- [OS-Atlas Linux](https://github.com/eerrgin/OS-Atlas/tree/main/docs/03-linux): mimari karşılaştırma.
+- [Kodların Derin Analizi — Linux](https://github.com/eerrgin/Kodlarin-Derin-Analizi/blob/main/systems/linux.md): çekirdek mimarisi ve kaynak kodu okuma.
+
 ## Öğrenme seviyeleri
 
 ### 1. Temel kullanım
