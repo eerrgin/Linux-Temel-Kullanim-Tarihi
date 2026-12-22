@@ -2,7 +2,7 @@
 
 Bu depo Linux'un tarihini ve temel işletim sistemi kavramlarını açıklar. Komut satırında üretim yapma, sistem yönetimi ve yazılım geliştirme çalışmaları için ayrı bir uygulama laboratuvarı hazırlanmıştır:
 
-**[Ergin Linux Lab — 14 modüllük Türkçe eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
+**[Ergin Linux Lab — 15 modüllük Türkçe eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
 
 ## Öğrenme seviyeleri
 
