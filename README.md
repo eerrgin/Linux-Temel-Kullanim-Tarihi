@@ -1,10 +1,8 @@
 # Linux Temel Kullanım ve Tarih Projesi
 
-Bu depo, Linux işletim sisteminin tarihini, çekirdek gelişimini, dağıtımlarını ve temel kullanımını anlatan eğitim amaçlı dosyalar içerir.
+Bu depo Linux'un tarihini, çekirdek gelişimini, dağıtımlarını ve Windows ile ilişkisini açıklar. Tarih ve kavram anlatımını uygulamalı mühendislik eğitimiyle tamamlamak için ayrı bir laboratuvar rotası eklenmiştir.
 
-Tüm bilgiler kamuya açık kaynaklardan derlenmiş tarihsel gerçeklere dayanır. Telif hakkı içeren materyal, yazılım indirme bağlantısı veya lisans ihlali teşvik eden hiçbir içerik bulunmaz.
-
-## Dosya Listesi
+## Linux tarihçesi
 
 1. [Giriş ve Unix-Minix Ortamı](01-Giris-ve-Unix-Minix.md)
 2. [Linux’un Doğuşu (1991)](02-Linux-Dogusu-1991.md)
@@ -19,18 +17,17 @@ Tüm bilgiler kamuya açık kaynaklardan derlenmiş tarihsel gerçeklere dayanı
 11. [3.x – 5.x Dönemi](11-3.x-5.x-Donemi.md)
 12. [Modern Linux (6.x ve Sonrası)](12-Modern-Linux.md)
 
-## Amaç
+## Uygulamalı öğrenim
 
-Bu proje, Linux’un nasıl başladığını, nasıl büyüdüğünü ve bugün neden bu kadar yaygın kullanıldığını anlamak isteyenler için hazırlanmıştır. Her dosya kendi içinde bağımsız bir anlatım sunar.
+**[Linux Uygulamalı Mühendislik Yolu](13-Linux-Uygulamali-Muhendislik.md)** — temel kullanıcıdan ileri seviye Linux geliştiricisine uzanan öğrenme basamakları.
 
+Daha ayrıntılı, örnek kodlu ve görev tabanlı eğitim:
 
----
+**[Ergin Linux Lab — 14 modüllük eğitim programı](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)**
 
-# Windows ve Linux Karşılaştırma Çalışması
+Program; terminal, Bash, dosya sistemi, izinler, süreçler, systemd, depolama, ağ, paket imzaları, Python, C, hata ayıklama, kernel kavramları, güvenlik ve bitirme projesini kapsar.
 
-Bu bölüm, depodaki Linux tarihçesi ve temel kullanım konularını tamamlayacak şekilde Windows ile Linux'u masaüstü bilgisayarlar açısından karşılaştırır.
-
-## Karşılaştırma dosyaları
+## Windows ve Linux karşılaştırması
 
 - [Windows işletim sistemi](01-Windows/README.md)
 - [Linux işletim sistemi](02-Linux/README.md)
@@ -39,6 +36,7 @@ Bu bölüm, depodaki Linux tarihçesi ve temel kullanım konularını tamamlayac
 - [Güvenlik ve performans](05-Guvenlik-ve-Performans/README.md)
 - [Kullanım alanları ve seçim rehberi](06-Kullanim-Alanlari/README.md)
 - [Sonuç](07-Sonuc/README.md)
-- [Kaynakça](KAYNAKCA.md)
 
-> Not: Mevcut Linux tarihçesi dosyaları korunmuştur. Yeni karşılaştırma bölümü ayrı klasörlerde tutulur.
+## Bilgi ve telif ilkesi
+
+Metinler özgün ifadelerle hazırlanır; dış kaynaklar doğrulama ve ileri okuma için bağlantı olarak verilir. Başka kaynakların metinleri veya kodları izinsiz kopyalanmaz. Bu depodaki özgün eğitim metinleri CC BY 4.0, özgün kod örnekleri MIT lisanslıdır. Üçüncü taraf materyaller bu lisansların dışındadır. Ayrıntı: [CONTENT-LICENSE.md](CONTENT-LICENSE.md), [LICENSE](LICENSE) ve [KAYNAKCA.md](KAYNAKCA.md).
